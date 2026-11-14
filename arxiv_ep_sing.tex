@@ -380,7 +380,11 @@ Let us consider a C-symmetric non-Hermitian matrix,
  0 & c & -d \\
 \end{bmatrix}, \quad
 %%%%%%%%%%%%%%%%%%%
-C =\text{diag}\lbrace 1,\,-1,\,1 \rbrace,\quad
+C = \begin{bmatrix}
+ 0 & 0 & 1 \\
+ 0 & -1 & 0 \\
+ 1 & 0 & 0 \\
+\end{bmatrix},\quad
 C \left ( \mathcal H^{\rm C}_3\right )^T C^{-1} = \epsilon_c \, \mathcal H^{\rm C}_3  \text{ with } \epsilon_c=-1 \,.
 \end{align}
 Here, $\lbrace b, \, c,\, d \rbrace $ are independent complex numbers. Just like the P-symmetric case, the C-symmetry with $\epsilon_c = -1 $ constrains the set of eigenvalues, $ \lbrace E_i \rbrace$, to obey the condition $\lbrace E_i \rbrace = \lbrace - E_j \rbrace $ \cite{emil_nh_nodal}. This implies that there will always be one zero eigenvalue (i.e., flat or non-dispersive band) for three-band systems.

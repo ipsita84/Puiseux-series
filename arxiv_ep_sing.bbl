@@ -372,10 +372,10 @@
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
   {{Mandal}}},\ }\bibfield  {title} {\bibinfo {title} {{Unconventional
   magnetoelectric conductivity and electrochemical response from dipole-like
-  sources of Berry curvature}},\ }\href {https://arxiv.org/abs/2602.08844}
-  {\bibfield  {journal} {\bibinfo  {journal} {arXiv e-prints}\ } (\bibinfo
-  {year} {2026})},\ \Eprint {https://arxiv.org/abs/2602.08844}
-  {arXiv:2602.08844 [cond-mat.mes-hall]} \BibitemShut {NoStop}%
+  sources of Berry curvature}},\ }\href
+  {https://doi.org/doi:10.1515/ot-2026-0035} {\bibfield  {journal} {\bibinfo
+  {journal} {Open Transport}\ }\textbf {\bibinfo {volume} {1}},\ \bibinfo
+  {pages} {20260035} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Mandal}(2026)}]{ips-fa}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {I.}~\bibnamefont
