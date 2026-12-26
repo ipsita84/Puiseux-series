@@ -1,0 +1,154 @@
+\documentclass[pra,showpacs,nofootinbib,10pt]{revtex4-2}
+\pdfoutput=1
+
+\usepackage{amsmath,amssymb,bm}
+\usepackage{graphicx}
+\usepackage[papersize={8.5in,11in}]{geometry}
+\usepackage[colorlinks=true,linkcolor=magenta,citecolor=blue,urlcolor=blue]{hyperref}
+
+\geometry{top=2 cm, left=1.5 cm, right= 1.5 cm, bottom=2 cm}
+\linespread{1.25}
+
+\newcommand{\nn}{\nonumber \\}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+\title{Erratum: Puiseux series about exceptional singularities dictated by symmetry-allowed Hessenberg forms of perturbation matrices
+[Phys. Rev. A 114, 042212 (2026)]}
+
+\author{Ipsita Mandal}
+\affiliation{Department of Physics, Shiv Nadar Institution of Eminence (SNIoE), Gautam Buddha Nagar, Uttar Pradesh 201314, India}
+
+\maketitle
+%%%%%%%%%%%%%%%%%%
+
+Errors have been found in some of the equations, in Figs.~1(b) and 3(b), and in parts of the accompanying text of the published version of the paper. They do not affect the main results and conclusions, which remain that (1) the exceptional points of third order (EP$_3$s) in P- and C-symmetric three-band systems show at most square-root singularities, and (2) PT-symmetric three-band systems generically support EP$_3$s with cube-root singularities. The corrections are listed below:
+
+\begin{enumerate}
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~II, the powers of $\epsilon$ in the second line of Eq.~(3) should be corrected, such that the equation reads:
+\begin{align}
+\lambda_{1, 1} & = \lambda - \alpha_{1, 1} \, \epsilon^{\frac{1}{2}} + \alpha_{1, 2} \, \epsilon + \cdots \nn
+\text{and } \quad \lambda_{1, 2} & = \lambda + \alpha_{1, 1} \, \epsilon^{\frac{1}{2}} + \alpha_{1, 2} \, \epsilon + \cdots \,.
+\tag{3}
+\end{align}
+In the line above Eq.~(6), $\omega_{s_3}$ should be replaced by $\omega_{s_1}$.
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~III, the nonzero matrix elements in Eq.~(9) should be unity, because the factor of $\epsilon$ has already been included in the definition of the perturbation, $\epsilon \, B_{2,2}$. Hence, the equation should be corrected to:
+\begin{align}
+B_{2,2} = \begin{bmatrix}
+0 & 0 \\
+1 & 0
+\end{bmatrix}, \quad \text{where }
+S\, B_{2,2}\, S^{-1} = \begin{bmatrix}
+0 & 1 \\
+0 & 0
+\end{bmatrix}.
+\tag{9}
+\end{align}
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~IV A, the $(2,1)$ elements of the matrices $\mathcal H_3^{\rm hopf}$ and $\mathcal H_3^{\rm hopf1}$ have a wrong sign in the published version. Eq.~(13) and the first line of Eq.~(14) should be corrected to:
+\begin{align}
+\mathcal H_3^{\rm hopf} = \begin{bmatrix}
+0 & k_x - i\, k_y & - i\, k_z + i\, a \\
+k_x + i\, k_y & 0 & 0 \\
+i\, k_z + i\, a & 0 & 0
+\end{bmatrix}
+\tag{13}
+\end{align}
+and
+\begin{align}
+\mathcal H_3^{\rm hopf1} = \begin{bmatrix}
+0 & \sin k_x - i \sin k_y & \Delta + e^{- i\, k_z} + \cos k_x + \cos k_y + i\, a \\
+\sin k_x + i \sin k_y & 0 & 0 \\
+\Delta + e^{ i\, k_z} + \cos k_x + \cos k_y + i\, a & 0 & 0
+\end{bmatrix},
+\tag{14}
+\end{align}
+respectively. The location of the ES$_3$ and the functions $f_1$ and $f_2$ in Eq.~(15) already correspond to these corrected forms.
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~IV A, a square root is missing in the eigenvalues shown below Eq.~(13), and the azimuthal angle has been denoted by two different symbols. With the ES$_3$ parametrised by $k_x = a \sin \theta \cos \alpha$, $k_y = a \sin \theta \sin \alpha$, and $k_z = a \cos \theta$, the eigenvalues should be corrected to:
+\begin{align}
+\Big \lbrace 0, \, \pm \sqrt{ a\, e^{- i \, \alpha}\, a_3 \sin \theta
++ a_1 \left( a_3 \, \epsilon + a\, e^{ i \, \alpha} \sin \theta \right)
+- i\, a\, a_4 \left( \cos \theta - 1 \right)
++ a_2 \left \lbrace a_4 \, \epsilon + i\, a \left( \cos \theta + 1 \right) \right \rbrace } \;\, \epsilon^{1/2} \Big \rbrace \,.
+\nonumber
+\end{align}
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~IV A, the discussion of $\mathcal H_3^{\rm hopf1}$ below Eq.~(15) should state that each nodal point transfigures into a pair of exceptional curves of third order. The value of $\Delta $ used for Fig.~1(a) is $\Delta = -1$, as given correctly in the caption, rather than $\Delta = 1$.
+
+%%%%%%%%%%%%%%%%%%
+\item
+Fig.~1(b) has been plotted for $a = 0.95$, while the caption and the text quote $a = 1$. In addition, the hexagonal Brillouin zone (hBZ) used for the plot is smaller than the one dictated by the vectors ${\boldsymbol \delta}_j$ in Eq.~(14), for which the $K$ and $K^\prime$ points are located at a distance of $4\,\pi/ (3\, \sqrt 3)$ from the centre of the hBZ. The corrected version is shown in Fig.~\ref{fig1b}. Each corner of the hBZ is surrounded by one third of a closed surface. Since the three corners of each type are related by reciprocal-lattice vectors, the six pieces combine to form one pair of ES$_3$s, centred at $K$ and $K^\prime$, rather than three pairs. The term ``tetragonal BZ'' in the accompanying text should be replaced by ``hexagonal BZ'', because the model is defined on honeycomb layers stacked along the $z$-direction, which form a three-dimensional hexagonal lattice [28].
+
+\begin{figure}[h!]
+\renewcommand\thefigure{1(b)}
+\centering
+\includegraphics[width=0.35 \textwidth]{epdipole2}
+\caption{One pair of third-order exceptional surfaces, centred at the $K$ and $K^\prime$ points, shows up on setting $a = 0.95$ in $\mathcal H_3^{\rm hopf2}$. The six pieces around the corners of the Brillouin zone combine to form this pair, since the three corners of each type are equivalent.\label{fig1b}}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~IV C, both $p$ and $q$ have the wrong overall sign in the published version. Eq.~(22) should be corrected to:
+\begin{align}
+& \lbrace E_1, \, E_2, \, E_3 \rbrace =
+\lbrace \alpha_+ + \alpha_-, \, \omega \, \alpha_+ + \omega^* \, \alpha_-, \, \omega^* \, \alpha_+ + \omega \, \alpha_- \rbrace \,, \nn
+& \text{where } p = \frac{a^2 + 2\, a\, k_z - k_x^2 - 2\, k_y^2 - k_z^2} {3}
+\text{ and } q = \frac{ \left( k_x^2 - 2\, k_y^2 \right) \left( k_z - a \right) } {2} \,.
+\tag{22}
+\end{align}
+The branches of the cube roots in $\alpha_\pm = \sqrt[3]{q \pm \sqrt{p^3 + q^2}}$ must be chosen such that $\alpha_+ \, \alpha_- = -\, p$.
+
+%%%%%%%%%%%%%%%%%%
+\item
+The surfaces for $p = 0$ and $q = 0$, shown in Fig.~3(a), are not affected by the above change of signs. However, the surface for $p^3 + q^2 = 0$ in Fig.~3(b) changes, and its corrected version is shown in Fig.~\ref{fig3b}. Furthermore, the EC$_3$ is not a knotted curve, but consists of three ellipses. The first one is given by $k_x^2 + 2\, k_y^2 = 2\, a^2$ in the plane $k_z = a$. The remaining two are given by $4\, k_y^2 + \left( k_z - a \right)^2 = 2\, a^2$ in the planes $k_x = \pm \, \sqrt 2 \, k_y$. The first ellipse crosses each of the other two at two points, while the latter two cross each other at $k_x = k_y = 0$ and $k_z = \left( 1 \pm \sqrt 2 \right) a$. The Jordan-normal form along the EC$_3$ is $\mathcal J_3 (0)$, except at the last two crossing-points, where it reduces to $\mathcal J_2 (0) \oplus \mathcal J_1 (0)$.
+
+\begin{figure}[h!]
+\renewcommand\thefigure{3(b)}
+\centering
+\includegraphics[width=0.35 \textwidth]{pt-ep2}
+\caption{The surface of ES$_2$ representing $p^3 + q^2 = 0$ (orange), on which the EC$_3$ (green), consisting of three ellipses, is superimposed. We have used $a = 1.25$ in Eq.~(22).\label{fig3b}}
+\end{figure}
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~IV C, the results for the two special cases should be corrected as follows:
+
+(i) For $k_z = 0$, the four EP$_3$s appear at $\lbrace k_z = 0, \, k_x = \pm \, a/ \sqrt 2, \, k_y = \pm \, a/2 \rbrace$. In part (a), the eigenvalues bifurcate as $\lbrace 0, \, \pm \sqrt{ k_z \left( k_z - 2\, a \right)} \rbrace$ for the EP$_3$ at $\lbrace k_z = 0, \, k_x = a/ \sqrt 2, \, k_y = a/2 \rbrace$. In part (b), the threefold-degenerate zero eigenvalue splits into $\lbrace \varepsilon_3, \, \omega \, \varepsilon_3, \, \omega^* \, \varepsilon_3 \rbrace$, with $\varepsilon_3$ remaining unchanged.
+
+(ii) For $k_z = a$, the EC$_3$ is parametrised by $k_x = \sqrt 2 \, a \cos \alpha$ and $k_y = a \sin \alpha$. The $\epsilon^{1/3}$-behaviour under the diagonal perturbation holds at the generic points of this curve, for which $k_x^2 \neq 2\, k_y^2$. Below Eq.~(24), the threefold-degenerate zero eigenvalue splits into $\lbrace \varepsilon_3, \, \omega \, \varepsilon_3, \, \omega^* \, \varepsilon_3 \rbrace$, with $\varepsilon_3$ remaining unchanged.
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~V, the phrase ``EC$_2$ (singular curves)'' should be replaced by ``ES$_2$s (singular surfaces)''.
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Sec.~V, it has been stated that both the P- and C-symmetries induce a $\mathbb Z_2$-grading, leading to a block-off-diagonal structure. This holds only for the P-symmetry. The argument should be replaced by the following one.
+
+For three-band systems, let $\lbrace v_1, \, v_2, \, v_3 \rbrace$ be the Jordan chain of $\mathcal J_3 (0)$, with $H\, v_1 = 0$, $H\, v_2 = v_1$, and $H\, v_3 = v_2$, and let $V$ be a symmetry-preserving perturbation. An upper-3 Hessenberg structure requires $V\, v_1$ to have a nonzero component along $v_3$. In the P-symmetric case, both $H$ and $V$ anticommute with $P$. The chain can be chosen such that its members alternate in parity, whence $v_1$ and $v_3$ have the same parity. Since $V$ reverses the parity, the component of $V\, v_1$ along $v_3$ vanishes. The C-symmetry involves the transpose of the matrix and provides the nondegenerate symmetric bilinear form, $\left( x, \, y \right) = x^T \, C^{-1} \, y$, which satisfies $\left( x, \, H\, y \right) = - \left( H\, x, \, y \right)$, with the same relation holding for $V$. This leads to $\left( v_1, \, v_1 \right) = \left( v_1, \, v_2 \right) = 0$, and the nondegeneracy of the form then demands $\left( v_1, \, v_3 \right) \neq 0$. Since the symmetry of the form implies $\left( v_1, \, V\, v_1 \right) = 0$, the component of $V\, v_1$ along $v_3$ vanishes again. Hence, both symmetries restrict the perturbation to the class of upper-2 Hessenberg matrices, as found in the paper.
+
+%%%%%%%%%%%%%%%%%%
+\item
+In Appendix~B, the left-hand side of Eq.~(B4) should read $S \, \mathcal B \, S^{-1}$ instead of $S^{-1} \, \mathcal B \, S$. In the sentence above it, ``PT-symmetric form'' should be replaced by ``C-symmetric form''.
+
+%%%%%%%%%%%%%%%%%%
+\item
+The fourfold-degenerate zero eigenvalue in Appendix~B, which has the Jordan-normal form of $\mathcal J_1 (0) \oplus \mathcal J_3 (0)$, has been referred to as an EP$_4$ in the abstract, Sec.~V, and Appendix~B. In the strict sense, it represents an EP$_3$ accompanied by a separate zero mode, because only three of the four eigenvectors coalesce. A single block $\mathcal J_4 (0)$ is forbidden by the C-symmetry. Eq.~(B1) implies that the product $\mathcal H_4^{\rm C} \, C$ is an antisymmetric matrix, such that the rank of $\mathcal H_4^{\rm C}$ must be even, while $\mathcal J_4 (0)$ has rank three. The splitting of the eigenvalues as $\epsilon^{1/2}$ remains unchanged.
+
+\end{enumerate}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\end{document}
